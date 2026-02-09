@@ -35,7 +35,7 @@ Here are some highlights of my work:
    - Python, Django, SQLite  
    - Tracks expenses with detailed reports and insights  
 
-> You can see all my projects in my [Portfolio](https://anjalijaisinghani.github.io/myportfolio/).
+> You can see all my projects in my [GitHub](https://github.com/anjalijaisinghani).
 
 ---
 
